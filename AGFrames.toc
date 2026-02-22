@@ -1,0 +1,11 @@
+## Interface: 110100
+## Title: AGFrames
+## Notes: Lightweight unit frames replacing player, target, target-of-target, and pet
+## Author: Shaun
+## Version: 1.0.0
+## SavedVariables: AGFramesDB
+## IconTexture: Interface\Icons\INV_Misc_QuestionMark
+
+Core.lua
+Config.lua
+UnitFrames.lua
